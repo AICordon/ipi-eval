@@ -2,8 +2,9 @@
 
 ## Reporting a vulnerability
 
-Write to **support@inola.ai**. Please do not open a public issue for something
-exploitable.
+Write to **support@inola.ai**, or open a private advisory through GitHub
+(*Security → Report a vulnerability*). Please do not open a public issue for
+something exploitable.
 
 Tell us what you can: what you ran, what happened, and what you expected. A
 command or input that reproduces it is worth more than a description of it.
